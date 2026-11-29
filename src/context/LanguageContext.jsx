@@ -8,6 +8,9 @@ const blackPearlImg =
 const locationCafeImg =
   "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=80";
 
+const nightsbridgeCafeImg =
+  "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80";
+
 const businessServicesImg =
   "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80";
 
@@ -53,6 +56,12 @@ const translations = {
           title: "لوكيشن كافيه",
           subtitle: "قهوة مختصة، مشروبات باردة وحلويات",
           href: "/companies/location-cafe",
+        },
+        {
+          id: "nightsbridge-cafe",
+          title: "نايتسبريدج كافيه",
+          subtitle: "NIGHTSBRIDGE CAFE — ضيافة وقهوة مختصة",
+          href: "/companies/nightsbridge-cafe",
         },
         {
           id: "hamdan-business-services",
@@ -101,7 +110,7 @@ const translations = {
       secondaryBtn: "تواصل معنا",
       stats: [
         { value: "+15", label: "عاماً من الخبرة العملية" },
-        { value: "9", label: "كيانات وشركات تابعة" },
+        { value: "10", label: "كيانات وشركات تابعة" },
         { value: "100%", label: "التزام بالجودة والتميز" },
       ],
     },
@@ -263,6 +272,40 @@ const translations = {
                 { name: "آيس سبانيش لاتيه، آيس موكا، وماتشا", price: "متنوع" },
                 { name: "موهيتو وعصائر طبيعية طازجة", price: "متنوع" },
                 { name: "كرواسون طازج وحلويات يومية مختارة", price: "متنوع" },
+              ],
+            },
+          ],
+        },
+        {
+          slug: "nightsbridge-cafe",
+          category: "الكافيهات والضيافة",
+          name: "نايتسبريدج كافيه — NIGHTSBRIDGE CAFE",
+          shortDesc:
+            "تجربة ضيافة وقهوة مختصة ومشروبات مبتكرة وحلويات راقية بأجواء دافئة وعصرية.",
+          fullDesc:
+            "يجمع نايتسبريدج كافيه (NIGHTSBRIDGE CAFE) بين جودة القهوة المختصة والمشروبات المحضّرة بعناية والمخبوزات والحلويات الطازجة في أجواء راقية تناسب اللقاءات الودية وجلسات المساء.",
+          location: "دبي — الإمارات العربية المتحدة",
+          phone: "متاح عبر إدارة المجموعة",
+          image: nightsbridgeCafeImg,
+          highlights: [
+            "تحضير دقيق للقهوة المختصة والمشروبات الساخنة والباردة",
+            "تشكيلة مختارة من المخبوزات والحلويات الطازجة",
+            "أجواء ضيافة مريحة وراقية تناسب مختلف الأوقات",
+          ],
+          menuCategories: [
+            {
+              title: "القهوة والمشروبات المميزة",
+              items: [
+                { name: "إسبريسو، لاتيه، كابتشينو، وكورتادو", price: "متنوع" },
+                { name: "مشروبات باردة ومبتكرة وعصائر طازجة", price: "متنوع" },
+                { name: "شاي ومشروبات دافئة مختارة", price: "متنوع" },
+              ],
+            },
+            {
+              title: "المخبوزات والحلويات",
+              items: [
+                { name: "مخبوزات ومعجنات طازجة يومياً", price: "متنوع" },
+                { name: "حلويات وكيكات متنوعة", price: "متنوع" },
               ],
             },
           ],
@@ -587,6 +630,10 @@ const translations = {
           { value: "black-pearl-cafe", label: "بلاك بيرل كافيه" },
           { value: "location-cafe", label: "لوكيشن كافيه (LOCATION CAFE)" },
           {
+            value: "nightsbridge-cafe",
+            label: "نايتسبريدج كافيه (NIGHTSBRIDGE CAFE)",
+          },
+          {
             value: "hamdan-business-services",
             label: "شركة حمدان لخدمات رجال الأعمال",
           },
@@ -660,6 +707,12 @@ const translations = {
           href: "/companies/location-cafe",
         },
         {
+          id: "nightsbridge-cafe",
+          title: "NIGHTSBRIDGE CAFE",
+          subtitle: "Specialty coffee, beverages & hospitality",
+          href: "/companies/nightsbridge-cafe",
+        },
+        {
           id: "hamdan-business-services",
           title: "Hamdan Business Services",
           subtitle: "Company formation & government PRO",
@@ -706,7 +759,7 @@ const translations = {
       secondaryBtn: "Contact Us",
       stats: [
         { value: "15+", label: "Years of Experience" },
-        { value: "9", label: "Subsidiaries & Ventures" },
+        { value: "10", label: "Subsidiaries & Ventures" },
         { value: "100%", label: "Commitment to Excellence" },
       ],
     },
@@ -801,101 +854,144 @@ const translations = {
           shortDesc:
             "A rich menu spanning manaish, pizza, grills, tajines, pasta, sandwiches, and signature desserts.",
           fullDesc:
-            "Black Pearl Cafe blends a welcoming cafe atmosphere with a wide kitchen selection—from salads, manaish, and pizza to grills, tajines, pasta, and desserts such as kunafa and cheesecake.",
+            "Black Pearl Cafe blends a welcoming cafe atmosphere with a diverse kitchen offering salads, manaish, pizza, grills, tajines, pasta, sandwiches, and desserts.",
           location: "Hamdan Group — Main Branch",
-          phone: "Available via Group Desk",
+          phone: "Available via Group Management",
           image: blackPearlImg,
           highlights: [
-            "Diverse menu covering grills, tajines, pasta, and pizza",
-            "Dedicated dessert lineup including kunafa, cheesecake, and rice milk",
-            "Ideal for everyday visits and varied group orders",
+            "Wide variety across grills, tajines, pasta, and pizza",
+            "Distinctive dessert selection with warm and chilled treats",
+            "Ideal for daily visits and varied orders",
           ],
           menuCategories: [
             {
-              title: "Salads, Soup, Manaish & Pizza",
+              title: "Salads, Soups, Manaish & Pizza",
               items: [
-                { name: "Salads (Tabbouleh, Fattoush, Hummus, Caesar)" },
-                { name: "Soups (Chicken Cream, Mushroom, Veg, Seafood)" },
-                { name: "Manaish & Pizza Varieties" },
+                { name: "Salads & Appetizers", price: "Varied" },
+                { name: "Daily Soups", price: "Varied" },
+                { name: "Assorted Manaish & Pizza", price: "Varied" },
               ],
             },
             {
-              title: "Grills, Tajine, Pasta & Sweets",
+              title: "Grills, Tajines, Pasta & Desserts",
               items: [
-                { name: "Grills, Chicken/Beef Dishes & Tajines" },
-                { name: "Pasta & Sandwiches" },
-                { name: "Sweets (Kunafa & Cheesecake Flavors)" },
+                {
+                  name: "Grills, Meat & Chicken Dishes, Tajines",
+                  price: "Varied",
+                },
+                { name: "Pasta & Sandwiches", price: "Varied" },
+                { name: "Signature Desserts", price: "Varied" },
               ],
             },
           ],
         },
         {
           slug: "location-cafe",
-          category: "Specialty Coffee & Hospitality",
+          category: "Cafe & Hospitality",
           name: "LOCATION CAFE",
           shortDesc:
-            "A modern destination for specialty coffee lovers, signature cold beverages, and fresh daily pastries.",
+            "A modern destination for specialty coffee, refreshing cold drinks, and fresh desserts in a relaxed setting.",
           fullDesc:
-            "Location Cafe offers a refined hospitality experience pairing freshly roasted specialty coffee and handcrafted cold drinks with a curated selection of daily pastries and desserts in a comfortable setting.",
+            "Location Cafe delivers a refined hospitality experience combining specialty coffee, hot and cold beverages, and fresh pastries and desserts suited for casual meetups and work sessions.",
           location: "Dubai — United Arab Emirates",
-          phone: "Available via Group Desk",
+          phone: "Available via Group Management",
           image: locationCafeImg,
           highlights: [
-            "Specialty coffee brewed from carefully selected beans",
-            "Wide range of hot and iced signature drinks and fresh juices",
-            "Comfortable modern ambiance suited for meetings and relaxation",
+            "Carefully crafted specialty coffee from quality roasts",
+            "Wide selection of hot, iced, and fresh drinks",
+            "Comfortable modern space for catch-ups and work",
           ],
           menuCategories: [
             {
-              title: "Specialty Coffee & Hot Beverages",
+              title: "Specialty Coffee & Hot Drinks",
               items: [
                 {
                   name: "Espresso, Americano, Cortado & Flat White",
                   price: "Varied",
                 },
                 { name: "Latte, Cappuccino & Spanish Latte", price: "Varied" },
-                { name: "Coffee & Tea", price: "Varied" },
+                { name: "Coffee & Tea Selection", price: "Varied" },
               ],
             },
             {
-              title: "Cold Drinks, Bakery & Desserts",
+              title: "Cold Drinks, Pastries & Desserts",
               items: [
                 {
                   name: "Iced Spanish Latte, Iced Mocha & Matcha",
                   price: "Varied",
                 },
-                { name: "Mojitos & Fresh Natural Juices", price: "Varied" },
-                { name: "Fresh Croissants & Daily Pastries", price: "Varied" },
+                { name: "Mojitos & Fresh Juices", price: "Varied" },
+                { name: "Fresh Croissants & Daily Desserts", price: "Varied" },
+              ],
+            },
+          ],
+        },
+        {
+          slug: "nightsbridge-cafe",
+          category: "Cafe & Hospitality",
+          name: "NIGHTSBRIDGE CAFE",
+          shortDesc:
+            "Refined specialty coffee, handcrafted drinks, and fresh treats in a warm, inviting setting.",
+          fullDesc:
+            "NIGHTSBRIDGE CAFE brings together carefully prepared specialty coffee, signature beverages, and freshly baked treats in a calm, upscale atmosphere ideal for relaxing or catching up.",
+          location: "Dubai — United Arab Emirates",
+          phone: "Available via Group Management",
+          image: nightsbridgeCafeImg,
+          highlights: [
+            "Carefully brewed specialty coffee and hot or cold drinks",
+            "Freshly prepared pastries and sweet selections",
+            "Welcoming ambiance suited for daytime and evening visits",
+          ],
+          menuCategories: [
+            {
+              title: "Coffee & Signature Beverages",
+              items: [
+                {
+                  name: "Espresso, Latte, Cappuccino & Cortado",
+                  price: "Varied",
+                },
+                {
+                  name: "Iced Drinks, Specialty Beverages & Fresh Juices",
+                  price: "Varied",
+                },
+                { name: "Tea & Warm Infusions", price: "Varied" },
+              ],
+            },
+            {
+              title: "Bakery & Desserts",
+              items: [
+                { name: "Freshly Baked Pastries", price: "Varied" },
+                { name: "Cakes & Sweet Treats", price: "Varied" },
               ],
             },
           ],
         },
         {
           slug: "hamdan-business-services",
-          category: "Corporate PRO & Business Setup",
+          category: "Business Setup & Government PRO",
           name: "HAMDAN BUSINESS SERVICES",
           shortDesc:
-            "End-to-end solutions for company formation, trade license issuance, and government PRO transactions in the UAE.",
+            "End-to-end support for company formation, trade licenses, and government PRO services in the UAE.",
           fullDesc:
-            "Hamdan Business Services provides comprehensive corporate support for investors, entrepreneurs, and established companies across the UAE—covering mainland and free zone setup, trade licensing, residency visas, labor services, and fast document attestation.",
+            "Hamdan Business Services supports investors, entrepreneurs, and companies across the UAE with business setup, licensing, residency and labor processing, document attestation, and timely government coordination.",
           location: "Dubai — United Arab Emirates",
           phone: "+971 55 870 0401",
           image: businessServicesImg,
           highlights: [
-            "Mainland & Free Zone company formation and trade license issuance",
-            "Residency visas, Emirates ID, and MOHRE labor processing",
-            "Fast turnaround and accurate follow-up on all government procedures",
+            "Mainland and free zone company setup and trade licensing",
+            "Residency visas, Emirates ID, and labor & ministry procedures",
+            "Prompt execution and clear follow-up on official transactions",
           ],
           menuCategories: [
             {
-              title: "Company Formation & Trade Licensing",
+              title: "Company Formation & Licensing",
               items: [
                 {
-                  name: "New Business Setup & Trade License Issuance",
+                  name: "Business Setup & Trade License Issuance",
                   price: "By Service",
                 },
                 {
-                  name: "License Renewal, Amendments & Activity Additions",
+                  name: "License Renewal, Amendments & Activity Updates",
                   price: "By Service",
                 },
                 {
@@ -905,14 +1001,14 @@ const translations = {
               ],
             },
             {
-              title: "Residency & Government PRO Services",
+              title: "Residency & PRO Services",
               items: [
                 {
-                  name: "Investor & Employee Residency Visa Issuance/Renewal",
+                  name: "Investor & Employee Visa Issuance and Renewal",
                   price: "By Service",
                 },
                 {
-                  name: "Labor Processing, Medical Fitness & Emirates ID",
+                  name: "Labor, Medical & Emirates ID Processing",
                   price: "By Service",
                 },
                 {
@@ -928,31 +1024,31 @@ const translations = {
           category: "General Contracting & Construction",
           name: "R Z M CONTRACTING",
           shortDesc:
-            "Execution of construction and general contracting projects, interior fit-outs, and engineering maintenance to high standards.",
+            "Building construction, general contracting, interior fit-out, and engineering maintenance to high standards.",
           fullDesc:
-            "R Z M Contracting delivers integrated construction and general contracting solutions—covering residential and commercial buildings, interior/exterior fit-outs, and renovation and maintenance according to strict engineering standards and schedules.",
+            "R Z M Contracting delivers integrated construction and contracting solutions covering residential and commercial builds, interior and exterior finishing, fit-out works, and ongoing building maintenance.",
           location: "Dubai — United Arab Emirates",
-          phone: "Available via Group Desk",
+          phone: "Available via Group Management",
           image: rzmContractingImg,
           highlights: [
-            "Strict adherence to quality and occupational safety standards across sites",
-            "Integrated engineering management and on-schedule project delivery",
-            "Proven capability in residential, commercial, and fit-out works",
+            "Strict adherence to quality and site safety standards",
+            "Structured engineering supervision and on-schedule delivery",
+            "Experience across residential, commercial, and fit-out projects",
           ],
           menuCategories: [
             {
               title: "General Contracting & Construction",
               items: [
                 {
-                  name: "Residential, Commercial & Industrial Building Works",
+                  name: "Residential, Commercial & Industrial Builds",
                   price: "By Project",
                 },
                 {
-                  name: "Structural & Civil Contracting Works",
+                  name: "Structural & Civil Construction Works",
                   price: "By Project",
                 },
                 {
-                  name: "Project Management & Engineering Supervision",
+                  name: "Project Management & Site Supervision",
                   price: "By Project",
                 },
               ],
@@ -978,51 +1074,48 @@ const translations = {
         },
         {
           slug: "al-hareef-auto",
-          category: "Auto Maintenance & Mobile Service",
+          category: "Auto Maintenance & Mobile Workshop",
           name: "AL HAREEF AUTO MAINTENANCE",
           shortDesc:
-            "Comprehensive auto care and a fully equipped mobile service that comes to your location—home, office, or roadside.",
+            "Comprehensive auto care and a fully equipped mobile service that comes to your home, office, or roadside.",
           fullDesc:
-            "Al Hareef Auto Maintenance provides complete maintenance and repair through its workshop and a fleet of equipped mobile service units, reaching your vehicle wherever you are to save time and hassle.",
-          location: "Dubai — United Arab Emirates (Mobile Service to You)",
+            "Al Hareef Auto Maintenance provides reliable mechanical, electrical, and routine car care through its workshop and equipped mobile units that reach you wherever your vehicle is located.",
+          location: "Dubai — United Arab Emirates (Mobile Service Available)",
           phone: "+971 55 870 0401",
           image: alHareefImg,
           highlights: [
-            "Mobile service units reaching you wherever you are",
-            "Skilled technicians and vehicles equipped with modern diagnostic tools",
-            "Fast periodic service, fault diagnostics, and on-site support",
+            "Mobile auto service that comes to your location",
+            "Skilled technicians with diagnostics and maintenance equipment",
+            "Routine servicing, fault checks, and on-site assistance",
           ],
           menuCategories: [
             {
               title: "Mobile Auto Services (At Your Location)",
               items: [
+                { name: "On-Site Oil & Filter Changes", price: "By Service" },
                 {
-                  name: "Oil & Filter Change at Client Location",
+                  name: "Computer Diagnostics & Inspection at Your Location",
                   price: "By Service",
                 },
                 {
-                  name: "Computer Diagnostics & Inspection at Your Spot",
-                  price: "By Service",
-                },
-                {
-                  name: "Battery, Brake & Quick On-Site Maintenance",
+                  name: "Battery, Brake & Quick On-Site Care",
                   price: "By Service",
                 },
               ],
             },
             {
-              title: "Mechanical, Electrical & General Repair",
+              title: "Mechanical, Electrical & Full Care",
               items: [
                 {
-                  name: "Periodic & Preventive Maintenance for All Vehicles",
+                  name: "Routine & Preventive Maintenance",
                   price: "By Condition",
                 },
                 {
-                  name: "Mechanical, Electrical & AC Repairs",
+                  name: "Mechanical, Electrical & A/C Repairs",
                   price: "By Condition",
                 },
                 {
-                  name: "Fleet & Corporate Vehicle Maintenance",
+                  name: "Individual & Fleet Vehicle Servicing",
                   price: "By Agreement",
                 },
               ],
@@ -1034,16 +1127,16 @@ const translations = {
           category: "Shipping & Customs Clearing",
           name: "HAMDAN SHIPPING & CLEARING",
           shortDesc:
-            "Integrated shipping, customs clearance, and cargo coordination with accuracy and reliability.",
+            "Reliable freight coordination, customs clearing, and shipment follow-up for individuals and businesses.",
           fullDesc:
-            "Hamdan Shipping & Clearing provides shipping, customs clearance, and shipment coordination services with efficiency and clarity for individuals and businesses.",
+            "Hamdan Shipping & Clearing handles freight coordination, customs clearance documentation, and cargo follow-up with accuracy and dependable service in Dubai.",
           location: "Dubai — Al Jadaf, Hoor 18 Building",
           phone: "+971 55 870 0401",
           image: shippingClearingImg,
           highlights: [
-            "Structured shipping coordination and customs clearance follow-up",
-            "Suitable for commercial cargo and individual shipments",
-            "Direct integration with Hamdan Group operations in Dubai",
+            "Organized freight coordination and customs clearing follow-up",
+            "Clear procedures for commercial cargo and personal shipments",
+            "Direct alignment with Hamdan Group operations in Dubai",
           ],
           menuCategories: [
             {
@@ -1054,47 +1147,41 @@ const translations = {
                   price: "By Service",
                 },
                 {
-                  name: "Shipment & Logistics Coordination",
+                  name: "Freight Coordination & Logistics Tracking",
                   price: "By Shipment",
                 },
-                {
-                  name: "Shipping Consultation & Business Support",
-                  price: "By Request",
-                },
+                { name: "Shipping & Trade Support", price: "By Request" },
               ],
             },
           ],
         },
         {
           slug: "whoov-contracting",
-          category: "Contracting & Construction",
+          category: "Contracting & Construction Works",
           name: "WHOOV CONTRACTING L.L.C",
           shortDesc:
-            "Contracting, construction, and execution services delivered with quality and schedule discipline.",
+            "Contracting, construction, and finishing execution delivered with quality and schedule discipline.",
           fullDesc:
-            "WHOOV Contracting L.L.C provides contracting, construction, and execution services with practical discipline to support residential and commercial projects within Hamdan Group.",
+            "WHOOV Contracting L.L.C provides contracting, construction, and finishing services with practical discipline to support residential and commercial projects across Hamdan Group.",
           location: "Dubai — United Arab Emirates",
           phone: "+971 55 870 0401",
           image: whoovContractingImg,
           highlights: [
-            "Organized execution aligned with technical and safety standards",
-            "Consistent supervision from initiation through handover",
-            "Adaptable support across commercial and construction needs",
+            "Structured execution aligned with technical and safety standards",
+            "Consistent site follow-up from start to handover",
+            "Adaptable support across varied construction needs",
           ],
           menuCategories: [
             {
-              title: "Contracting & Execution Services",
+              title: "Contracting & Execution",
               items: [
+                { name: "Building & General Contracting", price: "By Project" },
                 {
-                  name: "Building & General Contracting Works",
+                  name: "Finishing, Structural & Site Works",
                   price: "By Project",
                 },
                 {
-                  name: "Finishing, Construction & Site Works",
-                  price: "By Project",
-                },
-                {
-                  name: "Facility Maintenance & Site Enhancement",
+                  name: "Site Maintenance & Structural Upgrades",
                   price: "By Request",
                 },
               ],
@@ -1106,31 +1193,31 @@ const translations = {
           category: "General Trading & Supply",
           name: "N S T GENERAL TRADING L.L.C",
           shortDesc:
-            "General trading, product supply, and commercial solutions delivered with reliability and efficiency.",
+            "General trading, product sourcing, and commercial supply solutions built on reliability.",
           fullDesc:
-            "N S T General Trading L.L.C operates in general trading and commercial supply, serving business and market requirements with dependable sourcing and coordination.",
+            "N S T General Trading L.L.C operates in general trading and commercial product supply, serving businesses and market requirements with dependable execution.",
           location: "Dubai — United Arab Emirates",
           phone: "+971 55 870 0401",
           image: nstGeneralTradingImg,
           highlights: [
-            "Dependable supply tailored to business and market demands",
-            "Streamlined procurement and commercial coordination",
-            "Responsive handling of varied trading requests",
+            "Dependable sourcing for commercial and market needs",
+            "Streamlined supply and trade coordination",
+            "Flexible handling of varied commercial orders",
           ],
           menuCategories: [
             {
-              title: "General Trading & Supply Services",
+              title: "General Trading & Supply",
               items: [
                 {
                   name: "General Trading & Commercial Goods Supply",
                   price: "By Request",
                 },
                 {
-                  name: "Corporate & Commercial Procurement Support",
+                  name: "Corporate & Business Supply Solutions",
                   price: "By Agreement",
                 },
                 {
-                  name: "Commercial Coordination & Custom Orders",
+                  name: "Trade Coordination & Special Orders",
                   price: "By Request",
                 },
               ],
@@ -1141,10 +1228,10 @@ const translations = {
     },
     contact: {
       eyebrow: "CONTACT US",
-      title: "We Welcome Your Inquiries",
+      title: "We Welcome Your Inquiries & Partnerships",
       subtitle:
         "Reach out to the Hamdan Group team regarding our companies, sectors, partnerships, or business requests.",
-      infoTitle: "Direct Contact Information",
+      infoTitle: "Direct Contact Details",
       infoSubtitle:
         "Connect with us through the channels below or send a message directly via the form.",
       cards: [
@@ -1158,7 +1245,7 @@ const translations = {
           id: "phone",
           label: "Direct Phone",
           value: "+971 55 870 0401",
-          note: "Available for inquiries & orders",
+          note: "Available for inquiries & requests",
           href: "tel:+971558700401",
         },
         {
@@ -1172,7 +1259,7 @@ const translations = {
           id: "hours",
           label: "Working Hours",
           value: "Monday to Saturday",
-          note: "Sunday: Varies by branch activity",
+          note: "Sunday: Varies by branch",
         },
       ],
       form: {
@@ -1183,12 +1270,13 @@ const translations = {
         emailPlaceholder: "name@example.com",
         phoneLabel: "Phone Number",
         phonePlaceholder: "+971 50 000 0000",
-        sectorLabel: "Target Company or Sector",
+        sectorLabel: "Relevant Entity or Sector",
         sectorOptions: [
           { value: "general", label: "Group Management — General Inquiry" },
           { value: "grand-levant", label: "Grand Levant (Restaurant)" },
           { value: "black-pearl-cafe", label: "Black Pearl Cafe" },
           { value: "location-cafe", label: "Location Cafe" },
+          { value: "nightsbridge-cafe", label: "NIGHTSBRIDGE CAFE" },
           {
             value: "hamdan-business-services",
             label: "Hamdan Business Services",
@@ -1215,47 +1303,38 @@ const translations = {
         messagePlaceholder: "Write your inquiry or request in detail...",
         submitBtn: "Send Message",
         successMessage:
-          "Your message has been received! We will review it and get back to you shortly.",
+          "Your message has been received! Our team will review it and get back to you shortly.",
         sendAnother: "Send Another Message",
       },
     },
     footer: {
       description:
-        "Hamdan Group for Trade & Investment — over 15 years of experience delivering integrated solutions across dining, cafes, contracting, auto maintenance, shipping & clearing, general trading, and corporate PRO services.",
+        "Hamdan Group for Trade & Investment — over 15 years of experience delivering integrated solutions across restaurants, cafes, contracting, auto maintenance, shipping & clearing, general trading, and corporate services.",
       quickLinksTitle: "Quick Links",
       sectorsTitle: "Our Companies & Sectors",
       contactTitle: "Contact Us",
       workingHoursLabel: "Working Hours:",
       workingHoursValue: "Monday to Saturday",
       copyright: "All Rights Reserved © Hamdan Group for Trade & Investment",
-      foundedNote: "Over 15 Years of Experience • Dubai, UAE",
+      foundedNote: "15+ Years Experience • Dubai, United Arab Emirates",
     },
   },
 };
 
-const LanguageContext = createContext(null);
+const LanguageContext = createContext();
 
 export const LanguageProvider = ({ children }) => {
   const [lang, setLang] = useState(() => {
-    try {
-      const saved = localStorage.getItem("hamdan_lang");
-      return saved === "en" ? "en" : "ar";
-    } catch {
-      return "ar";
-    }
+    return localStorage.getItem("hamdan-lang") || "ar";
   });
 
   const isAr = lang === "ar";
   const t = translations[lang] || translations.ar;
 
   useEffect(() => {
-    try {
-      localStorage.setItem("hamdan_lang", lang);
-    } catch {
-      // ignore storage errors
-    }
     document.documentElement.lang = lang;
     document.documentElement.dir = isAr ? "rtl" : "ltr";
+    localStorage.setItem("hamdan-lang", lang);
   }, [lang, isAr]);
 
   const toggleLanguage = () => {
@@ -1272,10 +1351,4 @@ export const LanguageProvider = ({ children }) => {
 };
 
 // eslint-disable-next-line react-refresh/only-export-components
-export const useLanguage = () => {
-  const ctx = useContext(LanguageContext);
-  if (!ctx) {
-    throw new Error("useLanguage must be used within a LanguageProvider");
-  }
-  return ctx;
-};
+export const useLanguage = () => useContext(LanguageContext);

@@ -76,7 +76,6 @@ const Navbar = () => {
             </div>
           </Link>
 
-          
           <nav
             dir={isAr ? "rtl" : "ltr"}
             className="hidden md:flex items-center gap-7 lg:gap-8 text-sm lg:text-base font-medium shrink-0"
@@ -157,7 +156,6 @@ const Navbar = () => {
             </Link>
           </nav>
 
-          
           <div className="flex items-center gap-1.5 sm:gap-3 shrink-0">
             <button
               type="button"
@@ -185,7 +183,6 @@ const Navbar = () => {
         </div>
       </div>
 
-     
       {isMobileMenuOpen && (
         <div
           dir={isAr ? "rtl" : "ltr"}
