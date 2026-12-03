@@ -117,8 +117,8 @@ const Footer = () => {
                   <MapPin className="w-4 h-4 text-[#E6C567] shrink-0 mt-1" />
                   <span>
                     {isAr
-                      ? "دبي — الجداف، مبنى حور 18"
-                      : "Dubai — Al Jadaf, Hoor 18 Building"}
+                      ? "دبي، المدينة العالمية، الحي الفرنسي، مبنى R08"
+                      : "Dubai, International City, France Cluster, Building R08"}
                   </span>
                 </li>
 

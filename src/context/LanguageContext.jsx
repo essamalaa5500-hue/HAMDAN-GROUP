@@ -41,26 +41,26 @@ const translations = {
       sectors: [
         {
           id: "grand-levant",
-          title: "جراند ليفانت (المطعم)",
-          subtitle: "مطبخ شامي وأطباق رئيسية ومشويات",
+          title: "جراند ليفانت جورميه",
+          subtitle: "مطعم ومطبخ شامي وأطباق رئيسية ومشويات (24 ساعة)",
           href: "/companies/grand-levant",
         },
         {
           id: "black-pearl-cafe",
           title: "بلاك بيرل كافيه",
-          subtitle: "كافيه، مشويات، باستا، بيتزا وحلويات",
+          subtitle: "كافيه، مشويات، باستا، بيتزا وحلويات (24 ساعة)",
           href: "/companies/black-pearl-cafe",
         },
         {
           id: "location-cafe",
-          title: "لوكيشن كافيه",
-          subtitle: "قهوة مختصة، مشروبات باردة وحلويات",
+          title: "كافيه ومطعم لوكيشن",
+          subtitle: "مطعم، قهوة مختصة، مشروبات باردة وحلويات (24 ساعة)",
           href: "/companies/location-cafe",
         },
         {
           id: "nightsbridge-cafe",
           title: "نايتسبريدج كافيه",
-          subtitle: "NIGHTSBRIDGE CAFE — ضيافة وقهوة مختصة",
+          subtitle: "NIGHTSBRIDGE CAFE — ضيافة وقهوة مختصة (24 ساعة)",
           href: "/companies/nightsbridge-cafe",
         },
         {
@@ -77,7 +77,7 @@ const translations = {
         },
         {
           id: "al-hareef-auto",
-          title: "الحريف لصيانة السيارات",
+          title: "درب الحريف لصيانة السيارات",
           subtitle: "صيانة شاملة وخدمة متنقلة نصل إليك في مكانك",
           href: "/companies/al-hareef-auto",
         },
@@ -148,30 +148,31 @@ const translations = {
       eyebrow: "شركاتنا وقطاعاتنا",
       title: "مجموعة متنوعة من المشاريع والخدمات",
       subtitle:
-        "نبذة سريعة عن الشركات التابعة لمجموعة حمدان — اضغط على أي شركة لاستعراض صفحتها التفصيلية وقائمة خدماتها أو وجباتها.",
+        "نبذة سريعة عن الشركات التابعة لمجموعة حمدان — اضغط على أي اسم لاستعراض صفحته التفصيلية وقائمة خدماته أو وجباته.",
       viewDetails: "عرض التفاصيل الكاملة",
       backToHome: "العودة إلى الرئيسية",
       backToCompanies: "العودة إلى الشركات",
       menuHeading: "أبرز أقسام القائمة والخدمات",
-      highlightsHeading: "مميزات الشركة",
+      highlightsHeading: "المميزات وساعات العمل",
       infoHeading: "معلومات التواصل والموقع",
       currencyLabel: "درهم",
       items: [
         {
           slug: "grand-levant",
-          category: "المطاعم والمطبخ الشامي",
-          name: "جراند ليفانت — مطبخ ومأكولات شامية",
+          category: "مطعم ومطبخ شامي",
+          name: "جراند ليفانت جورميه — GRAND LEVANT GOURMET",
           shortDesc:
-            "نكهات شامية أصيلة، أطباق يومية طازجة، مشويات، فطائر، ومقبلات متنوعة.",
+            "مطعم ومطبخ شامي أصيل يقدم أطباقاً يومية طازجة، مشويات، فطائر، ومقبلات متنوعة على مدار 24 ساعة طوال أيام الأسبوع.",
           fullDesc:
-            "يقدم جراند ليفانت تجربة طعام شامية متكاملة تجمع بين الأطباق اليومية الطازجة، الشاميات، المقبلات الساخنة والباردة، المشويات، والبيتزا والمعجنات المحضرة يومياً بأعلى معايير الجودة.",
-          location: "دبي — الجداف، مبنى حور 18",
+            "يقدم جراند ليفانت جورميه (GRAND LEVANT GOURMET) تجربة مطعم ومطبخ شامي متكاملة على مدار 24 ساعة طوال أيام الأسبوع، تجمع بين الأطباق اليومية الطازجة، الشاميات، المقبلات الساخنة والباردة، المشويات، والبيتزا والمعجنات المحضرة بأعلى معايير الجودة.",
+          location: "دبي — المدينة العالمية، الحي الفرنسي، R08",
           phone: "+971 55 870 0401",
+          hours: "مفتوح 24 ساعة — جميع أيام الأسبوع",
           image: grandLevantImg,
           highlights: [
-            "أطباق يومية متنوعة محضرة طازجة يومياً",
-            "تشكيلة واسعة من الشاميات، المقبلات، والمشويات",
-            "معجنات وفطائر من الفرن، باستا وبيتزا بمعايير جودة عالية",
+            "مفتوح على مدار 24 ساعة طوال أيام الأسبوع",
+            "مطعم ومطبخ شامي بأطباق يومية متنوعة محضرة طازجة",
+            "تشكيلة واسعة من الشاميات، المقبلات، والمشويات والمعجنات",
           ],
           menuCategories: [
             {
@@ -189,14 +190,14 @@ const translations = {
               title: "المشويات، المعجنات والأطباق الرئيسية",
               items: [
                 {
-                  name: "مشويات مشكلة وأطباق رئيسية ولحوم وبحريات",
+                  name: "مشويات مشكلة وأطباق رئيسية ولحوم ومأكولات بحرية",
                   price: "متنوع",
                 },
                 {
                   name: "مناقيش، فطائر من الفرن، باستا وبيتزا",
                   price: "متنوع",
                 },
-                { name: "سلطات وسندوتشات", price: "متنوع" },
+                { name: "سلطات وساندويتشات", price: "متنوع" },
               ],
             },
           ],
@@ -204,18 +205,19 @@ const translations = {
         {
           slug: "black-pearl-cafe",
           category: "الكافيهات والضيافة والمأكولات",
-          name: "بلاك بيرل كافيه",
+          name: "بلاك بيرل كافيه — BLACK PEARL CAFE",
           shortDesc:
-            "قائمة متكاملة تجمع بين المناقيش، البيتزا، المشويات، الطواجن، الباستا، السندوتشات، والحلويات.",
+            "قائمة متكاملة تجمع بين المناقيش، البيتزا، المشويات، الطواجن، الباستا، الساندويتشات، والحلويات على مدار 24 ساعة.",
           fullDesc:
-            "يجمع بلاك بيرل كافيه بين أجواء الكافيه المريحة وتنوع المطبخ الغني من السلطات والمناقيش والبيتزا إلى المشويات والطواجن والباستا والحلويات الشرقية والغربية مثل الكنافة والتشيز كيك.",
-          location: "مجموعة حمدان — الفرع الرئيسي",
+            "يجمع بلاك بيرل كافيه بين أجواء الكافيه المريحة وتنوع المطبخ الغني من السلطات والمناقيش والبيتزا إلى المشويات والطواجن والباستا والحلويات الشرقية والغربية مثل الكنافة والتشيز كيك، ويعمل على مدار 24 ساعة طوال أيام الأسبوع.",
+          location: "دبي — المدينة العالمية، الحي الفرنسي، R08",
           phone: "متاح عبر إدارة المجموعة",
+          hours: "مفتوح 24 ساعة — جميع أيام الأسبوع",
           image: blackPearlImg,
           highlights: [
+            "يعمل على مدار 24 ساعة طوال أيام الأسبوع",
             "تنوع كبير بين المشويات، الطواجن، الباستا، والبيتزا",
             "ركن حلويات مميز يشمل الكنافة والتشيز كيك وأرز بالحليب",
-            "مناسب للجلسات اليومية والطلبات المتنوعة",
           ],
           menuCategories: [
             {
@@ -232,7 +234,7 @@ const translations = {
               title: "المشويات، الطواجن، الباستا والحلويات",
               items: [
                 { name: "مشويات، أطباق دجاج ولحوم، وطواجن" },
-                { name: "باستا وسندوتشات متنوعة" },
+                { name: "باستا وساندويتشات متنوعة" },
                 { name: "حلويات (كنافة وتشيز كيك بنكهات متعددة)" },
               ],
             },
@@ -240,37 +242,47 @@ const translations = {
         },
         {
           slug: "location-cafe",
-          category: "الكافيهات والضيافة",
-          name: "لوكيشن كافيه — LOCATION CAFE",
+          category: "الكافيهات والمطاعم والضيافة",
+          name: "كافيه ومطعم لوكيشن — LOCATION CAFE & RESTAURANT",
           shortDesc:
-            "وجهة عصرية لعشاق القهوة المختصة والمشروبات المبتكرة والحلويات الطازجة في أجواء مريحة.",
+            "كافيه ومطعم متكامل يقدم أطباقاً رئيسية ووجبات متنوعة إلى جانب القهوة المختصة والمشروبات والحلويات على مدار 24 ساعة.",
           fullDesc:
-            "يقدم لوكيشن كافيه تجربة ضيافة متميزة تجمع بين أجود أنواع القهوة المختصة والمشروبات الساخنة والباردة، إلى جانب تشكيلة مختارة من المخبوزات والحلويات اليومية المناسبة لجلسات العمل والاسترخاء.",
-          location: "دبي — الإمارات العربية المتحدة",
+            "يقدم كافيه ومطعم لوكيشن (LOCATION CAFE & RESTAURANT) تجربة ضيافة وطعام متكاملة على مدار 24 ساعة طوال أيام الأسبوع، تجمع بين وجبات المطعم المتنوعة من الفطور والأطباق الرئيسية والباستا والساندويتشات، وبين أجود أنواع القهوة المختصة والمشروبات والحلويات الطازجة.",
+          location: "دبي — المدينة العالمية، الحي الفرنسي، R08",
           phone: "متاح عبر إدارة المجموعة",
+          hours: "مفتوح 24 ساعة — جميع أيام الأسبوع",
           image: locationCafeImg,
           highlights: [
-            "قهوة مختصة محضرة بعناية من أجود المحاصيل",
-            "تشكيلة واسعة من المشروبات الباردة والساخنة والعصائر الطازجة",
-            "أجواء عصرية مريحة مناسبة للقاءات وجلسات العمل",
+            "مفتوح 24 ساعة طوال أيام الأسبوع لخدمة الزوار في أي وقت",
+            "قائمة مطعم متكاملة تشمل الفطور، الأطباق الرئيسية، الباستا، والساندويتشات",
+            "قهوة مختصة ومشروبات باردة وساخنة وحلويات طازجة",
           ],
           menuCategories: [
             {
-              title: "القهوة المختصة والمشروبات الساخنة",
+              title: "قائمة المطعم والأطباق الرئيسية",
               items: [
                 {
-                  name: "إسبريسو، أمريكانو، كورتادو، وفلات وايت",
+                  name: "وجبات فطور متنوعة وأطباق رئيسية طازجة",
                   price: "متنوع",
                 },
-                { name: "لاتيه، كابتشينو، وسبانيش لاتيه", price: "متنوع" },
-                { name: "قهوة وشاي", price: "متنوع" },
+                {
+                  name: "أطباق باستا، برجر، وساندويتشات ساخنة",
+                  price: "متنوع",
+                },
+                { name: "مقبلات وسلطات طازجة", price: "متنوع" },
               ],
             },
             {
-              title: "المشروبات الباردة والمخبوزات والحلويات",
+              title: "القهوة المختصة والمشروبات والحلويات",
               items: [
-                { name: "آيس سبانيش لاتيه، آيس موكا، وماتشا", price: "متنوع" },
-                { name: "موهيتو وعصائر طبيعية طازجة", price: "متنوع" },
+                {
+                  name: "إسبريسو، لاتيه، كابتشينو، وسبانيش لاتيه",
+                  price: "متنوع",
+                },
+                {
+                  name: "مشروبات باردة، ماتشا، موهيتو، وعصائر طازجة",
+                  price: "متنوع",
+                },
                 { name: "كرواسون طازج وحلويات يومية مختارة", price: "متنوع" },
               ],
             },
@@ -281,16 +293,17 @@ const translations = {
           category: "الكافيهات والضيافة",
           name: "نايتسبريدج كافيه — NIGHTSBRIDGE CAFE",
           shortDesc:
-            "تجربة ضيافة وقهوة مختصة ومشروبات مبتكرة وحلويات راقية بأجواء دافئة وعصرية.",
+            "تجربة ضيافة وقهوة مختصة ومشروبات مبتكرة وحلويات راقية بأجواء دافئة وعصرية على مدار 24 ساعة.",
           fullDesc:
-            "يجمع نايتسبريدج كافيه (NIGHTSBRIDGE CAFE) بين جودة القهوة المختصة والمشروبات المحضّرة بعناية والمخبوزات والحلويات الطازجة في أجواء راقية تناسب اللقاءات الودية وجلسات المساء.",
-          location: "دبي — الإمارات العربية المتحدة",
+            "يجمع نايتسبريدج كافيه (NIGHTSBRIDGE CAFE) بين جودة القهوة المختصة والمشروبات المحضّرة بعناية والمخبوزات والحلويات الطازجة في أجواء راقية على مدار 24 ساعة طوال أيام الأسبوع.",
+          location: "دبي — المدينة العالمية، الحي الفرنسي، R08",
           phone: "متاح عبر إدارة المجموعة",
+          hours: "مفتوح 24 ساعة — جميع أيام الأسبوع",
           image: nightsbridgeCafeImg,
           highlights: [
+            "مفتوح على مدار 24 ساعة طوال أيام الأسبوع",
             "تحضير دقيق للقهوة المختصة والمشروبات الساخنة والباردة",
             "تشكيلة مختارة من المخبوزات والحلويات الطازجة",
-            "أجواء ضيافة مريحة وراقية تناسب مختلف الأوقات",
           ],
           menuCategories: [
             {
@@ -313,12 +326,12 @@ const translations = {
         {
           slug: "hamdan-business-services",
           category: "خدمات رجال الأعمال وتخليص المعاملات",
-          name: "شركة حمدان لخدمات رجال الأعمال — HAMDAN BUSINESS SERVICES",
+          name: "حمدان لخدمات رجال الأعمال — HAMDAN BUSINESS SERVICES",
           shortDesc:
             "حلول متكاملة لتأسيس الشركات، إصدار وتجديد الرخص التجارية، وتخليص كافة المعاملات الحكومية في الإمارات.",
           fullDesc:
-            "توفر شركة حمدان لخدمات رجال الأعمال دعماً شاملاً للمستثمرين ورواد الأعمال والشركات في دولة الإمارات، بدءاً من تأسيس الشركات واستخراج الرخص التجارية، مروراً بمعاملات الإقامة والعمل والعمال، وحتى تصديق المستندات والمتابعة الحكومية السريعة.",
-          location: "دبي — الإمارات العربية المتحدة",
+            "توفر حمدان لخدمات رجال الأعمال دعماً شاملاً للمستثمرين ورواد الأعمال والشركات في دولة الإمارات، بدءاً من تأسيس الشركات واستخراج الرخص التجارية، مروراً بمعاملات الإقامة والعمل والعمال، وحتى تصديق المستندات والمتابعة الحكومية السريعة.",
+          location: "دبي — المدينة العالمية، الحي الفرنسي، R08",
           phone: "+971 55 870 0401",
           image: businessServicesImg,
           highlights: [
@@ -356,7 +369,7 @@ const translations = {
                   price: "حسب الخدمة",
                 },
                 {
-                  name: "الطباعة القانونية وتصديق العقود والمستندات",
+                  name: "خدمات الطباعة وتصديق العقود والمستندات",
                   price: "حسب الخدمة",
                 },
               ],
@@ -366,12 +379,12 @@ const translations = {
         {
           slug: "rzm-contracting",
           category: "المقاولات العامة والبناء",
-          name: "شركة آر زد إم للمقاولات — R Z M CONTRACTING",
+          name: "آر زد إم للمقاولات — R Z M CONTRACTING",
           shortDesc:
             "تنفيذ مشاريع البناء والمقاولات العامة، التجهيزات الداخلية، وأعمال الصيانة الهندسية بأعلى معايير الجودة.",
           fullDesc:
-            "تعمل شركة آر زد إم للمقاولات (R Z M CONTRACTING) على تقديم حلول متكاملة في قطاع الإنشاءات والمقاولات العامة، تشمل تنفيذ المباني السكنية والتجارية، أعمال التشطيبات والديكور الداخلي، والترميم والصيانة وفق أدق المواصفات الهندسية والجداول الزمنية.",
-          location: "دبي — الإمارات العربية المتحدة",
+            "تعمل آر زد إم للمقاولات (R Z M CONTRACTING) على تقديم حلول متكاملة في قطاع الإنشاءات والمقاولات العامة، تشمل تنفيذ المباني السكنية والتجارية، أعمال التشطيبات والديكور الداخلي، والترميم والصيانة وفق أدق المواصفات الهندسية والجداول الزمنية.",
+          location: "دبي — المدينة العالمية، الحي الفرنسي، R08",
           phone: "متاح عبر إدارة المجموعة",
           image: rzmContractingImg,
           highlights: [
@@ -419,12 +432,13 @@ const translations = {
         {
           slug: "al-hareef-auto",
           category: "صيانة السيارات والورشة المتنقلة",
-          name: "شركة الحريف لصيانة السيارات — AL HAREEF AUTO MAINTENANCE",
+          name: "درب الحريف لصيانة السيارات — DRB AL HAREEF AUTO MAINTENANCE",
           shortDesc:
             "صيانة شاملة وخدمة متنقلة مجهزة بالكامل نصل إليك في مكانك — في المنزل أو العمل أو على الطريق.",
           fullDesc:
-            "تقدم شركة الحريف لصيانة السيارات (AL HAREEF AUTO MAINTENANCE) خدمات صيانة وإصلاح متكاملة عبر مركز الصيانة وأسطول مركبات الصيانة المتنقلة المجهزة، لنصل إلى سيارتك في موقعك أينما كنت وتوفر عليك عناء التنقل والانتظار.",
-          location: "دبي — الإمارات العربية المتحدة (وخدمة متنقلة لموقعك)",
+            "تقدم درب الحريف لصيانة السيارات (DRB AL HAREEF AUTO MAINTENANCE) خدمات صيانة وإصلاح متكاملة عبر مركز الصيانة وأسطول مركبات الصيانة المتنقلة المجهزة، لنصل إلى سيارتك في موقعك أينما كنت وتوفر عليك عناء التنقل والانتظار.",
+          location:
+            "دبي — المدينة العالمية، الحي الفرنسي، R08 (وخدمة متنقلة لموقعك)",
           phone: "+971 55 870 0401",
           image: alHareefImg,
           highlights: [
@@ -476,8 +490,8 @@ const translations = {
           shortDesc:
             "حلول متكاملة للشحن الدولي والمحلي، التخليص الجمركي، ومتابعة الشحنات بدقة وكفاءة.",
           fullDesc:
-            "تقدم شركة حمدان للشحن والتخليص (HAMDAN SHIPPING & CLEARING) خدمات الشحن والتخليص الجمركي وتنسيق حركة البضائع والوثائق بكفاءة وموثوقية لخدمة الأفراد والشركات.",
-          location: "دبي — الجداف، مبنى حور 18",
+            "تقدم حمدان للشحن والتخليص (HAMDAN SHIPPING & CLEARING) خدمات الشحن والتخليص الجمركي وتنسيق حركة البضائع والوثائق بكفاءة وموثوقية لخدمة الأفراد والشركات.",
+          location: "دبي — المدينة العالمية، الحي الفرنسي، R08",
           phone: "+971 55 870 0401",
           image: shippingClearingImg,
           highlights: [
@@ -512,8 +526,8 @@ const translations = {
           shortDesc:
             "تنفيذ أعمال المقاولات والإنشاءات والتجهيزات وفق معايير الجودة والالتزام بالجدول الزمني.",
           fullDesc:
-            "تقدم شركة هوف للمقاولات ش.ذ.م.م (WHOOV CONTRACTING L.L.C) خدمات المقاولات والأعمال الإنشائية والتشطيبات بدقة وانضباط عملي لدعم المشاريع السكنية والتجارية ضمن منظومة مجموعة حمدان.",
-          location: "دبي — الإمارات العربية المتحدة",
+            "تقدم هوف للمقاولات ش.ذ.م.م (WHOOV CONTRACTING L.L.C) خدمات المقاولات والأعمال الإنشائية والتشطيبات بدقة وانضباط عملي لدعم المشاريع السكنية والتجارية ضمن منظومة مجموعة حمدان.",
+          location: "دبي — المدينة العالمية، الحي الفرنسي، R08",
           phone: "+971 55 870 0401",
           image: whoovContractingImg,
           highlights: [
@@ -548,8 +562,8 @@ const translations = {
           shortDesc:
             "خدمات التجارة العامة وتوريد البضائع والمنتجات والحلول التجارية بكفاءة وموثوقية.",
           fullDesc:
-            "تعمل شركة إن إس تي للتجارة العامة ش.ذ.م.م (N S T GENERAL TRADING L.L.C) في مجال التجارة العامة وتوريد المنتجات والسلع التجارية لتلبية احتياجات الشركات والسوق وفق معايير احترافية.",
-          location: "دبي — الإمارات العربية المتحدة",
+            "تعمل إن إس تي للتجارة العامة ش.ذ.م.م (N S T GENERAL TRADING L.L.C) في مجال التجارة العامة وتوريد المنتجات والسلع التجارية لتلبية احتياجات الشركات والسوق وفق معايير احترافية.",
+          location: "دبي — المدينة العالمية، الحي الفرنسي، R08",
           phone: "+971 55 870 0401",
           image: nstGeneralTradingImg,
           highlights: [
@@ -591,7 +605,7 @@ const translations = {
         {
           id: "location",
           label: "الموقع والعنوان",
-          value: "دبي — الجداف، مبنى حور 18",
+          value: "دبي — المدينة العالمية، الحي الفرنسي، R08",
           note: "الإمارات العربية المتحدة",
         },
         {
@@ -612,7 +626,7 @@ const translations = {
           id: "hours",
           label: "ساعات العمل",
           value: "من الاثنين إلى السبت",
-          note: "الأحد: حسب نشاط كل فرع",
+          note: "المطاعم والكافيهات: 24 ساعة طوال أيام الأسبوع",
         },
       ],
       form: {
@@ -626,21 +640,27 @@ const translations = {
         sectorLabel: "الجهة أو القطاع المعني",
         sectorOptions: [
           { value: "general", label: "إدارة المجموعة — استفسار عام" },
-          { value: "grand-levant", label: "جراند ليفانت (المطعم)" },
+          {
+            value: "grand-levant",
+            label: "جراند ليفانت جورميه (GRAND LEVANT GOURMET)",
+          },
           { value: "black-pearl-cafe", label: "بلاك بيرل كافيه" },
-          { value: "location-cafe", label: "لوكيشن كافيه (LOCATION CAFE)" },
+          {
+            value: "location-cafe",
+            label: "كافيه ومطعم لوكيشن (LOCATION CAFE & RESTAURANT)",
+          },
           {
             value: "nightsbridge-cafe",
             label: "نايتسبريدج كافيه (NIGHTSBRIDGE CAFE)",
           },
           {
             value: "hamdan-business-services",
-            label: "شركة حمدان لخدمات رجال الأعمال",
+            label: "حمدان لخدمات رجال الأعمال",
           },
-          { value: "rzm-contracting", label: "شركة آر زد إم للمقاولات" },
+          { value: "rzm-contracting", label: "آر زد إم للمقاولات" },
           {
             value: "al-hareef-auto",
-            label: "شركة الحريف لصيانة السيارات (متنقلة)",
+            label: "درب الحريف لصيانة السيارات (DRB AL HAREEF)",
           },
           {
             value: "hamdan-shipping-clearing",
@@ -671,7 +691,8 @@ const translations = {
       sectorsTitle: "شركاتنا وقطاعاتنا",
       contactTitle: "تواصل معنا",
       workingHoursLabel: "ساعات العمل:",
-      workingHoursValue: "من الاثنين إلى السبت",
+      workingHoursValue:
+        "المطاعم والكافيهات 24/7 • المكاتب من الاثنين إلى السبت",
       copyright: "جميع الحقوق محفوظة © مجموعة حمدان للتجارة والاستثمار",
       foundedNote: "خبرة أكثر من 15 عاماً • دبي، الإمارات العربية المتحدة",
     },
@@ -690,26 +711,27 @@ const translations = {
       sectors: [
         {
           id: "grand-levant",
-          title: "Grand Levant (Restaurant)",
-          subtitle: "Levantine kitchen, daily dishes & grills",
+          title: "GRAND LEVANT GOURMET",
+          subtitle:
+            "Levantine restaurant & kitchen, daily dishes & grills (24/7)",
           href: "/companies/grand-levant",
         },
         {
           id: "black-pearl-cafe",
           title: "Black Pearl Cafe",
-          subtitle: "Cafe, grills, pasta, pizza & desserts",
+          subtitle: "Cafe, grills, pasta, pizza & desserts (24/7)",
           href: "/companies/black-pearl-cafe",
         },
         {
           id: "location-cafe",
-          title: "Location Cafe",
-          subtitle: "Specialty coffee, cold drinks & desserts",
+          title: "Location Cafe & Restaurant",
+          subtitle: "Restaurant, specialty coffee, drinks & desserts (24/7)",
           href: "/companies/location-cafe",
         },
         {
           id: "nightsbridge-cafe",
           title: "NIGHTSBRIDGE CAFE",
-          subtitle: "Specialty coffee, beverages & hospitality",
+          subtitle: "Specialty coffee, beverages & hospitality (24/7)",
           href: "/companies/nightsbridge-cafe",
         },
         {
@@ -726,8 +748,9 @@ const translations = {
         },
         {
           id: "al-hareef-auto",
-          title: "Al Hareef Auto Maintenance",
-          subtitle: "Full auto repair & mobile service to your location",
+          title: "DRB AL HAREEF Auto Maintenance",
+          subtitle:
+            "Comprehensive Auto Repair & Mobile Service at Your Location",
           href: "/companies/al-hareef-auto",
         },
         {
@@ -768,7 +791,7 @@ const translations = {
       title: "Over 15 Years of Experience Building Sustainable Ventures",
       description:
         "Backed by over 15 years of experience, Hamdan Group for Trade & Investment operates as an institutional conglomerate combining sectoral diversity with operational discipline—developing and managing high-efficiency ventures that serve everyday market needs and support business growth.",
-      foundedBadge: "Over 15 Years Experience",
+      foundedBadge: "Over 15 Years of Experience",
       experienceValue: "15+ Years",
       highlights: [
         {
@@ -797,38 +820,39 @@ const translations = {
       eyebrow: "OUR COMPANIES & SECTORS",
       title: "A Diversified Portfolio of Ventures & Services",
       subtitle:
-        "Brief overview of Hamdan Group subsidiaries—click any company to view its dedicated page, full details, and offerings.",
+        "Brief overview of Hamdan Group subsidiaries—click any name to view its dedicated page, full details, and offerings.",
       viewDetails: "View Full Details",
       backToHome: "Back to Home",
       backToCompanies: "Back to Companies",
       menuHeading: "Featured Menu & Service Categories",
-      highlightsHeading: "Key Highlights",
+      highlightsHeading: "Key Highlights & Hours",
       infoHeading: "Location & Contact Info",
       currencyLabel: "AED",
       items: [
         {
           slug: "grand-levant",
           category: "Restaurant & Levantine Kitchen",
-          name: "GRAND LEVANT — Gourmet & Kitchen",
+          name: "GRAND LEVANT GOURMET",
           shortDesc:
-            "Authentic Levantine flavors, fresh daily dishes, grills, oven specialties, and varied appetizers.",
+            "Authentic Levantine restaurant and kitchen offering fresh daily dishes, grills, oven specialties, and appetizers 24/7.",
           fullDesc:
-            "Grand Levant delivers a complete Levantine dining experience featuring fresh daily dishes, Shamayat, hot and cold appetizers, grills, pasta, and oven-baked specialties prepared daily with consistent quality standards.",
-          location: "Dubai — Al Jadaf, Hoor 18 Building",
+            "GRAND LEVANT GOURMET delivers a complete Levantine restaurant and kitchen experience open 24 hours a day, 7 days a week—featuring fresh daily dishes, Levantine Specialties, hot and cold appetizers, grills, pasta, and oven-baked specialties prepared to high quality standards.",
+          location: "Dubai — International City, France Cluster, R08",
           phone: "+971 55 870 0401",
+          hours: "Open 24 Hours — 7 Days a Week",
           image: grandLevantImg,
           highlights: [
-            "Varied daily dishes freshly prepared every day",
-            "Wide selection of Shamayat, appetizers, and charcoal grills",
-            "Oven-baked manaish, pies, pasta, and pizza to high quality standards",
+            "Open 24 hours a day, 7 days a week",
+            "Levantine restaurant & kitchen with freshly prepared daily dishes",
+            "Wide selection of Levantine Specialties, appetizers, charcoal grills & oven pies",
           ],
           menuCategories: [
             {
-              title: "Daily Dishes, Shamayat & Appetizers",
+              title: "Daily Dishes, Levantine Specialties & Appetizers",
               items: [
                 { name: "Daily Dish Selection", price: "Daily" },
                 {
-                  name: "Authentic Shamayat & Traditional Plates",
+                  name: "Authentic Levantine Specialties & Traditional Dishes",
                   price: "Varied",
                 },
                 { name: "Soups, Cold & Hot Appetizers", price: "Varied" },
@@ -852,16 +876,17 @@ const translations = {
           category: "Cafe, Dining & Hospitality",
           name: "BLACK PEARL CAFE",
           shortDesc:
-            "A rich menu spanning manaish, pizza, grills, tajines, pasta, sandwiches, and signature desserts.",
+            "A rich menu spanning manaish, pizza, grills, tajines, pasta, sandwiches, and signature desserts—open 24/7.",
           fullDesc:
-            "Black Pearl Cafe blends a welcoming cafe atmosphere with a diverse kitchen offering salads, manaish, pizza, grills, tajines, pasta, sandwiches, and desserts.",
-          location: "Hamdan Group — Main Branch",
+            "Black Pearl Cafe blends a welcoming cafe atmosphere with a diverse kitchen offering salads, manaish, pizza, grills, tajines, pasta, sandwiches, and desserts, operating 24 hours a day, 7 days a week.",
+          location: "Dubai — International City, France Cluster, R08",
           phone: "Available via Group Management",
+          hours: "Open 24 Hours — 7 Days a Week",
           image: blackPearlImg,
           highlights: [
+            "Open 24 hours a day, 7 days a week",
             "Wide variety across grills, tajines, pasta, and pizza",
             "Distinctive dessert selection with warm and chilled treats",
-            "Ideal for daily visits and varied orders",
           ],
           menuCategories: [
             {
@@ -887,40 +912,47 @@ const translations = {
         },
         {
           slug: "location-cafe",
-          category: "Cafe & Hospitality",
-          name: "LOCATION CAFE",
+          category: "Cafe, Restaurant & Hospitality",
+          name: "LOCATION CAFE & RESTAURANT",
           shortDesc:
-            "A modern destination for specialty coffee, refreshing cold drinks, and fresh desserts in a relaxed setting.",
+            "A full-service cafe and restaurant offering main courses, pasta, sandwiches, specialty coffee, drinks, and desserts 24/7.",
           fullDesc:
-            "Location Cafe delivers a refined hospitality experience combining specialty coffee, hot and cold beverages, and fresh pastries and desserts suited for casual meetups and work sessions.",
-          location: "Dubai — United Arab Emirates",
+            "Location Cafe & Restaurant delivers an all-day dining and hospitality experience open 24 hours a day, 7 days a week—combining hearty breakfast plates, main courses, pasta, and hot sandwiches with specialty coffee, refreshing drinks, and fresh desserts.",
+          location: "Dubai — International City, France Cluster, R08",
           phone: "Available via Group Management",
+          hours: "Open 24 Hours — 7 Days a Week",
           image: locationCafeImg,
           highlights: [
-            "Carefully crafted specialty coffee from quality roasts",
-            "Wide selection of hot, iced, and fresh drinks",
-            "Comfortable modern space for catch-ups and work",
+            "Open 24 hours a day, 7 days a week",
+            "Full restaurant menu including breakfast, main courses, pasta & sandwiches",
+            "Specialty coffee, hot and iced drinks, and freshly baked desserts",
           ],
           menuCategories: [
             {
-              title: "Specialty Coffee & Hot Drinks",
+              title: "Restaurant Menu & Main Courses",
               items: [
                 {
-                  name: "Espresso, Americano, Cortado & Flat White",
+                  name: "All-Day Breakfast & Fresh Main Courses",
                   price: "Varied",
                 },
-                { name: "Latte, Cappuccino & Spanish Latte", price: "Varied" },
-                { name: "Coffee & Tea Selection", price: "Varied" },
+                {
+                  name: "Pasta Dishes, Burgers & Hot Sandwiches",
+                  price: "Varied",
+                },
+                { name: "Appetizers & Fresh Salads", price: "Varied" },
               ],
             },
             {
-              title: "Cold Drinks, Pastries & Desserts",
+              title: "Specialty Coffee, Drinks & Desserts",
               items: [
                 {
-                  name: "Iced Spanish Latte, Iced Mocha & Matcha",
+                  name: "Espresso, Latte, Cappuccino & Spanish Latte",
                   price: "Varied",
                 },
-                { name: "Mojitos & Fresh Juices", price: "Varied" },
+                {
+                  name: "Iced Drinks, Matcha, Mojitos & Fresh Juices",
+                  price: "Varied",
+                },
                 { name: "Fresh Croissants & Daily Desserts", price: "Varied" },
               ],
             },
@@ -931,16 +963,17 @@ const translations = {
           category: "Cafe & Hospitality",
           name: "NIGHTSBRIDGE CAFE",
           shortDesc:
-            "Refined specialty coffee, handcrafted drinks, and fresh treats in a warm, inviting setting.",
+            "Refined specialty coffee, handcrafted drinks, and fresh treats in a warm, inviting setting—open 24/7.",
           fullDesc:
-            "NIGHTSBRIDGE CAFE brings together carefully prepared specialty coffee, signature beverages, and freshly baked treats in a calm, upscale atmosphere ideal for relaxing or catching up.",
-          location: "Dubai — United Arab Emirates",
+            "NIGHTSBRIDGE CAFE brings together carefully prepared specialty coffee, signature beverages, and freshly baked treats in a calm, upscale atmosphere open 24 hours a day, 7 days a week.",
+          location: "Dubai — International City, France Cluster, R08",
           phone: "Available via Group Management",
+          hours: "Open 24 Hours — 7 Days a Week",
           image: nightsbridgeCafeImg,
           highlights: [
+            "Open 24 hours a day, 7 days a week",
             "Carefully brewed specialty coffee and hot or cold drinks",
             "Freshly prepared pastries and sweet selections",
-            "Welcoming ambiance suited for daytime and evening visits",
           ],
           menuCategories: [
             {
@@ -974,7 +1007,7 @@ const translations = {
             "End-to-end support for company formation, trade licenses, and government PRO services in the UAE.",
           fullDesc:
             "Hamdan Business Services supports investors, entrepreneurs, and companies across the UAE with business setup, licensing, residency and labor processing, document attestation, and timely government coordination.",
-          location: "Dubai — United Arab Emirates",
+          location: "Dubai — International City, France Cluster, R08",
           phone: "+971 55 870 0401",
           image: businessServicesImg,
           highlights: [
@@ -1027,7 +1060,7 @@ const translations = {
             "Building construction, general contracting, interior fit-out, and engineering maintenance to high standards.",
           fullDesc:
             "R Z M Contracting delivers integrated construction and contracting solutions covering residential and commercial builds, interior and exterior finishing, fit-out works, and ongoing building maintenance.",
-          location: "Dubai — United Arab Emirates",
+          location: "Dubai — International City, France Cluster, R08",
           phone: "Available via Group Management",
           image: rzmContractingImg,
           highlights: [
@@ -1075,12 +1108,13 @@ const translations = {
         {
           slug: "al-hareef-auto",
           category: "Auto Maintenance & Mobile Workshop",
-          name: "AL HAREEF AUTO MAINTENANCE",
+          name: "DRB AL HAREEF AUTO MAINTENANCE",
           shortDesc:
             "Comprehensive auto care and a fully equipped mobile service that comes to your home, office, or roadside.",
           fullDesc:
-            "Al Hareef Auto Maintenance provides reliable mechanical, electrical, and routine car care through its workshop and equipped mobile units that reach you wherever your vehicle is located.",
-          location: "Dubai — United Arab Emirates (Mobile Service Available)",
+            "DRB AL HAREEF Auto Maintenance provides reliable mechanical, electrical, and routine car care through its workshop and equipped mobile units that reach you wherever your vehicle is located.",
+          location:
+            "Dubai — International City, France Cluster, R08 (Mobile Service Available)",
           phone: "+971 55 870 0401",
           image: alHareefImg,
           highlights: [
@@ -1108,11 +1142,11 @@ const translations = {
               items: [
                 {
                   name: "Routine & Preventive Maintenance",
-                  price: "By Condition",
+                  price: "Depending on the Vehicle's Condition",
                 },
                 {
                   name: "Mechanical, Electrical & A/C Repairs",
-                  price: "By Condition",
+                  price: "Depending on the Vehicle's Condition",
                 },
                 {
                   name: "Individual & Fleet Vehicle Servicing",
@@ -1130,7 +1164,7 @@ const translations = {
             "Reliable freight coordination, customs clearing, and shipment follow-up for individuals and businesses.",
           fullDesc:
             "Hamdan Shipping & Clearing handles freight coordination, customs clearance documentation, and cargo follow-up with accuracy and dependable service in Dubai.",
-          location: "Dubai — Al Jadaf, Hoor 18 Building",
+          location: "Dubai — International City, France Cluster, R08",
           phone: "+971 55 870 0401",
           image: shippingClearingImg,
           highlights: [
@@ -1163,7 +1197,7 @@ const translations = {
             "Contracting, construction, and finishing execution delivered with quality and schedule discipline.",
           fullDesc:
             "WHOOV Contracting L.L.C provides contracting, construction, and finishing services with practical discipline to support residential and commercial projects across Hamdan Group.",
-          location: "Dubai — United Arab Emirates",
+          location: "Dubai — International City, France Cluster, R08",
           phone: "+971 55 870 0401",
           image: whoovContractingImg,
           highlights: [
@@ -1196,7 +1230,7 @@ const translations = {
             "General trading, product sourcing, and commercial supply solutions built on reliability.",
           fullDesc:
             "N S T General Trading L.L.C operates in general trading and commercial product supply, serving businesses and market requirements with dependable execution.",
-          location: "Dubai — United Arab Emirates",
+          location: "Dubai — International City, France Cluster, R08",
           phone: "+971 55 870 0401",
           image: nstGeneralTradingImg,
           highlights: [
@@ -1230,7 +1264,7 @@ const translations = {
       eyebrow: "CONTACT US",
       title: "We Welcome Your Inquiries & Partnerships",
       subtitle:
-        "Reach out to the Hamdan Group team regarding our companies, sectors, partnerships, or business requests.",
+        "Reach out to the Hamdan Group team regarding our entities, sectors, partnerships, or business requests.",
       infoTitle: "Direct Contact Details",
       infoSubtitle:
         "Connect with us through the channels below or send a message directly via the form.",
@@ -1238,7 +1272,7 @@ const translations = {
         {
           id: "location",
           label: "Location & Address",
-          value: "Dubai — Al Jadaf, Hoor 18 Building",
+          value: "Dubai — International City, France Cluster, R08",
           note: "United Arab Emirates",
         },
         {
@@ -1259,7 +1293,7 @@ const translations = {
           id: "hours",
           label: "Working Hours",
           value: "Monday to Saturday",
-          note: "Sunday: Varies by branch",
+          note: "Restaurants & Cafes: Open 24/7 All Week",
         },
       ],
       form: {
@@ -1273,9 +1307,9 @@ const translations = {
         sectorLabel: "Relevant Entity or Sector",
         sectorOptions: [
           { value: "general", label: "Group Management — General Inquiry" },
-          { value: "grand-levant", label: "Grand Levant (Restaurant)" },
+          { value: "grand-levant", label: "GRAND LEVANT GOURMET" },
           { value: "black-pearl-cafe", label: "Black Pearl Cafe" },
-          { value: "location-cafe", label: "Location Cafe" },
+          { value: "location-cafe", label: "Location Cafe & Restaurant" },
           { value: "nightsbridge-cafe", label: "NIGHTSBRIDGE CAFE" },
           {
             value: "hamdan-business-services",
@@ -1284,7 +1318,7 @@ const translations = {
           { value: "rzm-contracting", label: "R Z M Contracting" },
           {
             value: "al-hareef-auto",
-            label: "Al Hareef Auto Maintenance (Mobile)",
+            label: "DRB AL HAREEF Auto Maintenance (Mobile)",
           },
           {
             value: "hamdan-shipping-clearing",
@@ -1314,9 +1348,10 @@ const translations = {
       sectorsTitle: "Our Companies & Sectors",
       contactTitle: "Contact Us",
       workingHoursLabel: "Working Hours:",
-      workingHoursValue: "Monday to Saturday",
+      workingHoursValue:
+        "Restaurants & Cafes 24/7 • Offices Monday to Saturday",
       copyright: "All Rights Reserved © Hamdan Group for Trade & Investment",
-      foundedNote: "15+ Years Experience • Dubai, United Arab Emirates",
+      foundedNote: "15+ Years of Experience • Dubai, United Arab Emirates",
     },
   },
 };
