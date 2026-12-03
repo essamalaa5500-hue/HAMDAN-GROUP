@@ -154,7 +154,7 @@ const translations = {
       backToCompanies: "العودة إلى الشركات",
       menuHeading: "أبرز أقسام القائمة والخدمات",
       highlightsHeading: "المميزات وساعات العمل",
-      infoHeading: "معلومات التواصل والموقع",
+      infoHeading: "معلومات التواصل",
       currencyLabel: "درهم",
       items: [
         {
@@ -165,7 +165,6 @@ const translations = {
             "مطعم ومطبخ شامي أصيل يقدم أطباقاً يومية طازجة، مشويات، فطائر، ومقبلات متنوعة على مدار 24 ساعة طوال أيام الأسبوع.",
           fullDesc:
             "يقدم جراند ليفانت جورميه (GRAND LEVANT GOURMET) تجربة مطعم ومطبخ شامي متكاملة على مدار 24 ساعة طوال أيام الأسبوع، تجمع بين الأطباق اليومية الطازجة، الشاميات، المقبلات الساخنة والباردة، المشويات، والبيتزا والمعجنات المحضرة بأعلى معايير الجودة.",
-          location: "دبي — المدينة العالمية، الحي الفرنسي، R08",
           phone: "+971 55 870 0401",
           hours: "مفتوح 24 ساعة — جميع أيام الأسبوع",
           image: grandLevantImg,
@@ -210,7 +209,6 @@ const translations = {
             "قائمة متكاملة تجمع بين المناقيش، البيتزا، المشويات، الطواجن، الباستا، الساندويتشات، والحلويات على مدار 24 ساعة.",
           fullDesc:
             "يجمع بلاك بيرل كافيه بين أجواء الكافيه المريحة وتنوع المطبخ الغني من السلطات والمناقيش والبيتزا إلى المشويات والطواجن والباستا والحلويات الشرقية والغربية مثل الكنافة والتشيز كيك، ويعمل على مدار 24 ساعة طوال أيام الأسبوع.",
-          location: "دبي — المدينة العالمية، الحي الفرنسي، R08",
           phone: "متاح عبر إدارة المجموعة",
           hours: "مفتوح 24 ساعة — جميع أيام الأسبوع",
           image: blackPearlImg,
@@ -248,7 +246,6 @@ const translations = {
             "كافيه ومطعم متكامل يقدم أطباقاً رئيسية ووجبات متنوعة إلى جانب القهوة المختصة والمشروبات والحلويات على مدار 24 ساعة.",
           fullDesc:
             "يقدم كافيه ومطعم لوكيشن (LOCATION CAFE & RESTAURANT) تجربة ضيافة وطعام متكاملة على مدار 24 ساعة طوال أيام الأسبوع، تجمع بين وجبات المطعم المتنوعة من الفطور والأطباق الرئيسية والباستا والساندويتشات، وبين أجود أنواع القهوة المختصة والمشروبات والحلويات الطازجة.",
-          location: "دبي — المدينة العالمية، الحي الفرنسي، R08",
           phone: "متاح عبر إدارة المجموعة",
           hours: "مفتوح 24 ساعة — جميع أيام الأسبوع",
           image: locationCafeImg,
@@ -296,7 +293,6 @@ const translations = {
             "تجربة ضيافة وقهوة مختصة ومشروبات مبتكرة وحلويات راقية بأجواء دافئة وعصرية على مدار 24 ساعة.",
           fullDesc:
             "يجمع نايتسبريدج كافيه (NIGHTSBRIDGE CAFE) بين جودة القهوة المختصة والمشروبات المحضّرة بعناية والمخبوزات والحلويات الطازجة في أجواء راقية على مدار 24 ساعة طوال أيام الأسبوع.",
-          location: "دبي — المدينة العالمية، الحي الفرنسي، R08",
           phone: "متاح عبر إدارة المجموعة",
           hours: "مفتوح 24 ساعة — جميع أيام الأسبوع",
           image: nightsbridgeCafeImg,
@@ -331,7 +327,6 @@ const translations = {
             "حلول متكاملة لتأسيس الشركات، إصدار وتجديد الرخص التجارية، وتخليص كافة المعاملات الحكومية في الإمارات.",
           fullDesc:
             "توفر حمدان لخدمات رجال الأعمال دعماً شاملاً للمستثمرين ورواد الأعمال والشركات في دولة الإمارات، بدءاً من تأسيس الشركات واستخراج الرخص التجارية، مروراً بمعاملات الإقامة والعمل والعمال، وحتى تصديق المستندات والمتابعة الحكومية السريعة.",
-          location: "دبي — المدينة العالمية، الحي الفرنسي، R08",
           phone: "+971 55 870 0401",
           image: businessServicesImg,
           highlights: [
@@ -384,7 +379,6 @@ const translations = {
             "تنفيذ مشاريع البناء والمقاولات العامة، التجهيزات الداخلية، وأعمال الصيانة الهندسية بأعلى معايير الجودة.",
           fullDesc:
             "تعمل آر زد إم للمقاولات (R Z M CONTRACTING) على تقديم حلول متكاملة في قطاع الإنشاءات والمقاولات العامة، تشمل تنفيذ المباني السكنية والتجارية، أعمال التشطيبات والديكور الداخلي، والترميم والصيانة وفق أدق المواصفات الهندسية والجداول الزمنية.",
-          location: "دبي — المدينة العالمية، الحي الفرنسي، R08",
           phone: "متاح عبر إدارة المجموعة",
           image: rzmContractingImg,
           highlights: [
@@ -437,8 +431,6 @@ const translations = {
             "صيانة شاملة وخدمة متنقلة مجهزة بالكامل نصل إليك في مكانك — في المنزل أو العمل أو على الطريق.",
           fullDesc:
             "تقدم درب الحريف لصيانة السيارات (DRB AL HAREEF AUTO MAINTENANCE) خدمات صيانة وإصلاح متكاملة عبر مركز الصيانة وأسطول مركبات الصيانة المتنقلة المجهزة، لنصل إلى سيارتك في موقعك أينما كنت وتوفر عليك عناء التنقل والانتظار.",
-          location:
-            "دبي — المدينة العالمية، الحي الفرنسي، R08 (وخدمة متنقلة لموقعك)",
           phone: "+971 55 870 0401",
           image: alHareefImg,
           highlights: [
@@ -491,7 +483,6 @@ const translations = {
             "حلول متكاملة للشحن الدولي والمحلي، التخليص الجمركي، ومتابعة الشحنات بدقة وكفاءة.",
           fullDesc:
             "تقدم حمدان للشحن والتخليص (HAMDAN SHIPPING & CLEARING) خدمات الشحن والتخليص الجمركي وتنسيق حركة البضائع والوثائق بكفاءة وموثوقية لخدمة الأفراد والشركات.",
-          location: "دبي — المدينة العالمية، الحي الفرنسي، R08",
           phone: "+971 55 870 0401",
           image: shippingClearingImg,
           highlights: [
@@ -527,7 +518,6 @@ const translations = {
             "تنفيذ أعمال المقاولات والإنشاءات والتجهيزات وفق معايير الجودة والالتزام بالجدول الزمني.",
           fullDesc:
             "تقدم هوف للمقاولات ش.ذ.م.م (WHOOV CONTRACTING L.L.C) خدمات المقاولات والأعمال الإنشائية والتشطيبات بدقة وانضباط عملي لدعم المشاريع السكنية والتجارية ضمن منظومة مجموعة حمدان.",
-          location: "دبي — المدينة العالمية، الحي الفرنسي، R08",
           phone: "+971 55 870 0401",
           image: whoovContractingImg,
           highlights: [
@@ -563,7 +553,6 @@ const translations = {
             "خدمات التجارة العامة وتوريد البضائع والمنتجات والحلول التجارية بكفاءة وموثوقية.",
           fullDesc:
             "تعمل إن إس تي للتجارة العامة ش.ذ.م.م (N S T GENERAL TRADING L.L.C) في مجال التجارة العامة وتوريد المنتجات والسلع التجارية لتلبية احتياجات الشركات والسوق وفق معايير احترافية.",
-          location: "دبي — المدينة العالمية، الحي الفرنسي، R08",
           phone: "+971 55 870 0401",
           image: nstGeneralTradingImg,
           highlights: [
@@ -826,7 +815,7 @@ const translations = {
       backToCompanies: "Back to Companies",
       menuHeading: "Featured Menu & Service Categories",
       highlightsHeading: "Key Highlights & Hours",
-      infoHeading: "Location & Contact Info",
+      infoHeading: "Contact Info",
       currencyLabel: "AED",
       items: [
         {
@@ -837,7 +826,6 @@ const translations = {
             "Authentic Levantine restaurant and kitchen offering fresh daily dishes, grills, oven specialties, and appetizers 24/7.",
           fullDesc:
             "GRAND LEVANT GOURMET delivers a complete Levantine restaurant and kitchen experience open 24 hours a day, 7 days a week—featuring fresh daily dishes, Levantine Specialties, hot and cold appetizers, grills, pasta, and oven-baked specialties prepared to high quality standards.",
-          location: "Dubai — International City, France Cluster, R08",
           phone: "+971 55 870 0401",
           hours: "Open 24 Hours — 7 Days a Week",
           image: grandLevantImg,
@@ -879,7 +867,6 @@ const translations = {
             "A rich menu spanning manaish, pizza, grills, tajines, pasta, sandwiches, and signature desserts—open 24/7.",
           fullDesc:
             "Black Pearl Cafe blends a welcoming cafe atmosphere with a diverse kitchen offering salads, manaish, pizza, grills, tajines, pasta, sandwiches, and desserts, operating 24 hours a day, 7 days a week.",
-          location: "Dubai — International City, France Cluster, R08",
           phone: "Available via Group Management",
           hours: "Open 24 Hours — 7 Days a Week",
           image: blackPearlImg,
@@ -918,7 +905,6 @@ const translations = {
             "A full-service cafe and restaurant offering main courses, pasta, sandwiches, specialty coffee, drinks, and desserts 24/7.",
           fullDesc:
             "Location Cafe & Restaurant delivers an all-day dining and hospitality experience open 24 hours a day, 7 days a week—combining hearty breakfast plates, main courses, pasta, and hot sandwiches with specialty coffee, refreshing drinks, and fresh desserts.",
-          location: "Dubai — International City, France Cluster, R08",
           phone: "Available via Group Management",
           hours: "Open 24 Hours — 7 Days a Week",
           image: locationCafeImg,
@@ -966,7 +952,6 @@ const translations = {
             "Refined specialty coffee, handcrafted drinks, and fresh treats in a warm, inviting setting—open 24/7.",
           fullDesc:
             "NIGHTSBRIDGE CAFE brings together carefully prepared specialty coffee, signature beverages, and freshly baked treats in a calm, upscale atmosphere open 24 hours a day, 7 days a week.",
-          location: "Dubai — International City, France Cluster, R08",
           phone: "Available via Group Management",
           hours: "Open 24 Hours — 7 Days a Week",
           image: nightsbridgeCafeImg,
@@ -1007,7 +992,6 @@ const translations = {
             "End-to-end support for company formation, trade licenses, and government PRO services in the UAE.",
           fullDesc:
             "Hamdan Business Services supports investors, entrepreneurs, and companies across the UAE with business setup, licensing, residency and labor processing, document attestation, and timely government coordination.",
-          location: "Dubai — International City, France Cluster, R08",
           phone: "+971 55 870 0401",
           image: businessServicesImg,
           highlights: [
@@ -1060,7 +1044,6 @@ const translations = {
             "Building construction, general contracting, interior fit-out, and engineering maintenance to high standards.",
           fullDesc:
             "R Z M Contracting delivers integrated construction and contracting solutions covering residential and commercial builds, interior and exterior finishing, fit-out works, and ongoing building maintenance.",
-          location: "Dubai — International City, France Cluster, R08",
           phone: "Available via Group Management",
           image: rzmContractingImg,
           highlights: [
@@ -1113,8 +1096,6 @@ const translations = {
             "Comprehensive auto care and a fully equipped mobile service that comes to your home, office, or roadside.",
           fullDesc:
             "DRB AL HAREEF Auto Maintenance provides reliable mechanical, electrical, and routine car care through its workshop and equipped mobile units that reach you wherever your vehicle is located.",
-          location:
-            "Dubai — International City, France Cluster, R08 (Mobile Service Available)",
           phone: "+971 55 870 0401",
           image: alHareefImg,
           highlights: [
@@ -1164,7 +1145,6 @@ const translations = {
             "Reliable freight coordination, customs clearing, and shipment follow-up for individuals and businesses.",
           fullDesc:
             "Hamdan Shipping & Clearing handles freight coordination, customs clearance documentation, and cargo follow-up with accuracy and dependable service in Dubai.",
-          location: "Dubai — International City, France Cluster, R08",
           phone: "+971 55 870 0401",
           image: shippingClearingImg,
           highlights: [
@@ -1197,7 +1177,6 @@ const translations = {
             "Contracting, construction, and finishing execution delivered with quality and schedule discipline.",
           fullDesc:
             "WHOOV Contracting L.L.C provides contracting, construction, and finishing services with practical discipline to support residential and commercial projects across Hamdan Group.",
-          location: "Dubai — International City, France Cluster, R08",
           phone: "+971 55 870 0401",
           image: whoovContractingImg,
           highlights: [
@@ -1230,7 +1209,6 @@ const translations = {
             "General trading, product sourcing, and commercial supply solutions built on reliability.",
           fullDesc:
             "N S T General Trading L.L.C operates in general trading and commercial product supply, serving businesses and market requirements with dependable execution.",
-          location: "Dubai — International City, France Cluster, R08",
           phone: "+971 55 870 0401",
           image: nstGeneralTradingImg,
           highlights: [
