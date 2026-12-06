@@ -321,7 +321,7 @@ const translations = {
         },
         {
           slug: "hamdan-business-services",
-          category: "خدمات رجال الأعمال وتخليص المعاملات",
+          category: "خدمات رجال الأعمال",
           name: "حمدان لخدمات رجال الأعمال — HAMDAN BUSINESS SERVICES",
           shortDesc:
             "حلول متكاملة لتأسيس الشركات، إصدار وتجديد الرخص التجارية، وتخليص كافة المعاملات الحكومية في الإمارات.",
